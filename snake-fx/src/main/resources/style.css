@@ -1,0 +1,101 @@
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 14px;
+}
+
+.screen {
+    -fx-background-color: #1f3d2b;
+}
+
+.title {
+    -fx-font-size: 64px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #ffffff;
+    -fx-effect: dropshadow(gaussian, #0b1d12, 6, 0.5, 0, 3);
+}
+
+.title-small {
+    -fx-font-size: 30px;
+    -fx-font-weight: 900;
+    -fx-text-fill: #ffffff;
+}
+
+.subtitle {
+    -fx-font-size: 15px;
+    -fx-text-fill: #b8d8c0;
+}
+
+.stat {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.hint {
+    -fx-text-fill: #9fc3aa;
+    -fx-font-size: 12px;
+    -fx-text-alignment: center;
+}
+
+.warning {
+    -fx-text-fill: #ffd166;
+    -fx-font-size: 12px;
+}
+
+.record {
+    -fx-text-fill: #ffe066;
+    -fx-font-weight: bold;
+    -fx-font-size: 16px;
+}
+
+.board {
+    -fx-border-color: #0f2417;
+    -fx-border-width: 4;
+    -fx-border-radius: 6;
+    -fx-background-color: #0f2417;
+}
+
+.toast {
+    -fx-background-color: rgba(0, 0, 0, 0.65);
+    -fx-text-fill: white;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-padding: 8 22 8 22;
+    -fx-background-radius: 12;
+}
+
+.overlay {
+    -fx-background-color: rgba(15, 36, 23, 0.92);
+    -fx-background-radius: 14;
+    -fx-padding: 24;
+}
+
+.button {
+    -fx-background-color: #2f6b45;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 8 18 8 18;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #3b8556;
+}
+
+.button.primary {
+    -fx-background-color: #e0a526;
+    -fx-text-fill: #2a1d00;
+}
+
+.button.primary:hover {
+    -fx-background-color: #f0b83a;
+}
+
+.text-field, .combo-box {
+    -fx-background-radius: 8;
+}
+
+.table-view {
+    -fx-background-radius: 8;
+}
